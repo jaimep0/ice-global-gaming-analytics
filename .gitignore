@@ -208,3 +208,5 @@ __marimo__/
 
 # Local virtual environment
 ice_global/
+# macOS metadata
+.DS_Store
